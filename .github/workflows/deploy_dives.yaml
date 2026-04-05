@@ -29,7 +29,7 @@ jobs:
           base: "main"    # Workflow triggered by push event when base input parameter is the same as the branch that triggered the workflow. Changes are detected against the most recent commit on the same branch before the push
           filters: |
             # Register each dive folder here (name must match folder)
-            eastlake-sales: dives/eastlake-sales/**
+            nyc-taxi-overview: dives/nyc-taxi-overview/**
 
   deploy:
     name: Deploy Dives
